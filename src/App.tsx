@@ -230,7 +230,30 @@ export default function App() {
               </div>
               <div>
                 <h2 className="max-w-[610px] text-[38px] font-black leading-[1.08] tracking-[-0.055em] md:text-[58px]">
-                  一座城市的速度，也可以很温柔
+                  一座城市的速度，也可以很
+                  <span className="whitespace-nowrap">
+                    温柔
+                    <svg
+                      aria-hidden="true"
+                      className="ml-[0.2em] inline-block h-auto w-[1.15em] -rotate-9 align-[-0.12em]"
+                      viewBox="0 0 56 48"
+                    >
+                      <path
+                        fill="#FFE5BB"
+                        d="M9 22C8 17 8 11 9 6c.3-1.5 1.8-2 3-1.1l11 8.6a29 29 0 0 1 13 .9l10-6.5c1.3-.8 2.8 0 2.8 1.5l-.2 15C51 28 52 31 51 35c-1.7 7-10.5 10-23.4 9.5C14 44 5 40 4.5 32.5 4.2 28.7 6 25 9 22Z"
+                      />
+                      <path fill="#ECA477" d="M12.5 10.5 20 16l-7.5 3.4a33 33 0 0 1 0-8.9Zm32.3 2.9-.2 8.2-6.2-4.4 6.4-3.8Z" />
+                      <path
+                        fill="none"
+                        stroke="#493239"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2"
+                        d="M15.5 29.5q2.5-3 5 0m15 0q2.5-3 5 0m-14 2.5 1.5 1 1.5-1M28 33c0 2-2.4 2.8-3.5 1.6m3.5-1.6c0 2 2.4 2.8 3.5 1.6"
+                      />
+                      <path fill="none" stroke="#D98F69" strokeLinecap="round" strokeWidth="1.6" d="m9 31 4 1m-4 2 4 .2m33-2.2-4 1m4 2-4 .2" />
+                    </svg>
+                  </span>
                 </h2>
                 <p className="mt-5 max-w-[520px] text-sm leading-7 text-white/76 md:text-base">
                   从夜间地铁到社区巴士，新的公共交通系统如何重塑我们与城市的关系。
