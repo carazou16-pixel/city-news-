@@ -1,6 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap");
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Noto Sans SC:Black";
+  src: url("https://static.figma.com/font/NotoSansSC-VF_2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
 @layer base {
   :root {
     font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;

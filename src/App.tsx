@@ -191,7 +191,12 @@ export default function App() {
               <span className="h-2 w-2 rounded-full bg-[#ff4a3d] shadow-[0_0_0_4px_rgba(255,74,61,.12)]" />
               2026 年 3 月 9 日 · 周一
             </div>
-            <h1 className="text-[38px] font-black leading-none tracking-[-0.06em] md:text-[56px]">今天，值得关注</h1>
+            <h1
+              className="text-[56px] leading-[56px] font-black tracking-[-3.36px] text-balance [font-family:'Noto_Sans_SC:Black','Noto_Sans_SC',sans-serif] min-[26rem]:whitespace-nowrap"
+              data-node-id="549:1327"
+            >
+              今天，值得发现
+            </h1>
           </div>
           <p className="max-w-[310px] text-sm leading-6 text-[#777a82]">
             从世界正在发生的事里，为你挑选真正重要的部分。
@@ -223,7 +228,7 @@ export default function App() {
             />
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(4,11,24,.9)_0%,rgba(4,11,24,.52)_52%,rgba(4,11,24,.05)_100%)]" />
             <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#061020]/80 to-transparent md:hidden" />
-            <div className="relative z-10 flex min-h-[510px] max-w-[650px] flex-col justify-between p-6 text-white md:min-h-[540px] md:p-12">
+            <div style={{ background: "none", borderColor: "rgba(0, 0, 0, 0)", borderStyle: "none", "--figma-make-local-effect-type": "DROP_SHADOW", boxShadow: "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px" }} className="relative z-10 flex min-h-[510px] max-w-[650px] flex-col justify-between p-6 text-white md:min-h-[540px] md:p-12">
               <div className="flex items-center gap-3">
                 <span className="rounded-full bg-white/15 px-3 py-1.5 text-xs font-bold backdrop-blur-md">今日焦点</span>
                 <span className="text-xs text-white/70">城市 · 8 分钟阅读</span>
